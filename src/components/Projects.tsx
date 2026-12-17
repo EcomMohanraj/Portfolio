@@ -260,7 +260,7 @@ export default function Projects({ tnBikeRaceImages }: { tnBikeRaceImages?: Proj
     >
       {/* Section Header */}
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-        <p className="section-label">02. Featured Projects</p>
+        <p className="section-label">03. Featured Projects</p>
         <span className="text-xs font-mono text-muted bg-surface-2 px-2.5 py-1 rounded-md border border-border self-start sm:self-auto">
           1 Game on Google Play · 2 Commerce Platforms · 1 Live Website · 1 Embedded Project
         </span>

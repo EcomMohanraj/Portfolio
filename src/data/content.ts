@@ -23,7 +23,25 @@ export const profile = {
     "I’m a Full Stack Software Engineer with production experience building web applications using React, Next.js, TypeScript, Golang, Node.js and PostgreSQL. I have worked on a production Healthcare Information Management System and independently built and deployed full-stack platforms involving e-commerce, real-time communication, payments, authentication and automated testing. I enjoy working across the complete application lifecycle — from database and API design to frontend development, testing and deployment.",
 };
 
-export const experience = [
+export type ExperienceCertificate = { label: string; url: string };
+
+export type ExperienceRole = {
+  title: string;
+  period: string;
+  highlights: string[];
+  certificate?: ExperienceCertificate;
+};
+
+export type ExperienceEntry = {
+  company: string;
+  location: string;
+  period: string;
+  promotionCallout?: string;
+  roles: ExperienceRole[];
+  technologies: string[];
+};
+
+export const experience: ExperienceEntry[] = [
   {
     company: "Sanrado Techsolutions LLP, Tiruppur",
     location: "Tiruppur, Tamil Nadu, India",
@@ -44,6 +62,10 @@ export const experience = [
           "Troubleshot production deployment and database issues.",
           "Worked across the software development lifecycle on a live production system.",
         ],
+        certificate: {
+          label: "View Experience Letter",
+          url: "/certificates/sanrado-experience-letter.pdf",
+        },
       },
       {
         title: "Software Developer Intern",
@@ -51,8 +73,32 @@ export const experience = [
         highlights: [
           "Contributed to full-stack feature development and API integration for the Healthcare Information Management System using React, Next.js, JavaScript, Golang, and PostgreSQL.",
         ],
+        certificate: {
+          label: "View Internship Certificate",
+          url: "/certificates/sanrado-internship-certificate.pdf",
+        },
       },
     ],
+    technologies: ["React", "TypeScript", "Golang", "PostgreSQL", "MQTT", "REST APIs"],
+  },
+  {
+    company: "Hackup Technology, Coimbatore",
+    location: "Coimbatore, Tamil Nadu, India",
+    period: "Dec 2024 – Mar 2025",
+    roles: [
+      {
+        title: "Project Intern (MCA Final-Year Project)",
+        period: "Dec 2024 – Mar 2025",
+        highlights: [
+          "Built a Wi-Fi jamming detection system on ESP32 that alerts through a buzzer and LED, tested in a controlled lab setup.",
+        ],
+        certificate: {
+          label: "View Certificate",
+          url: "/certificates/hackup-project-certificate.pdf",
+        },
+      },
+    ],
+    technologies: ["C++", "ESP32 (NodeMCU)", "Arduino IDE"],
   },
 ];
 
@@ -276,6 +322,7 @@ export const wifiJammingProject = {
   position: "Embedded Security",
   year: "Dec 2024 – Mar 2025",
   liveUrl: null,
+  extraLinks: [{ label: "View Certificate", url: "/certificates/hackup-project-certificate.pdf" }],
   githubUrl: null,
   releaseStatus: null,
   description:

@@ -57,7 +57,7 @@ export default function Skills() {
       className="mx-auto max-w-5xl px-4 sm:px-6 py-12 sm:py-20 scroll-mt-20 border-t border-border/60"
     >
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-2 mb-2">
-        <p className="section-label">03. Technical Competencies</p>
+        <p className="section-label">04. Technical Competencies</p>
         <span className="text-xs font-mono text-muted bg-surface-2 px-2.5 py-1 rounded-md border border-border self-start sm:self-auto">
           Production-Tested Stack
         </span>
