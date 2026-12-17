@@ -10,10 +10,6 @@ export default function Experience() {
     >
       <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-2">
         <p className="section-label">02. Production Engineering Work</p>
-        <span className="inline-flex items-center gap-1.5 px-3 py-1 rounded-full text-xs font-semibold bg-[#10b981]/10 text-[#34d399] border border-[#10b981]/25 self-start sm:self-auto">
-          <TrendingUp size={13} className="shrink-0" />
-          <span>Promoted in 3 Months</span>
-        </span>
       </div>
 
       <h2 className="text-2xl sm:text-3xl md:text-4xl font-bold text-foreground mb-3">

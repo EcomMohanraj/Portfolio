@@ -1,4 +1,4 @@
-import { Briefcase, GraduationCap, MapPin, CheckCircle2 } from "lucide-react";
+import { Briefcase, GraduationCap, CheckCircle2 } from "lucide-react";
 import { profile, education } from "@/data/content";
 
 export default function About() {
