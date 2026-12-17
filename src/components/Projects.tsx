@@ -270,7 +270,7 @@ export default function Projects({ tnBikeRaceImages }: { tnBikeRaceImages?: Proj
         Engineered Platforms &amp; Products
       </h2>
       <p className="text-sm sm:text-base text-muted max-w-2xl mb-10 sm:mb-12">
-        A 3D Android racing game live on Google Play, two deployed commerce platforms with multi-role workflows, live payments, real-time communication, and automated E2E testing, one live business website with an admin panel, and an embedded security proof-of-concept.
+        A 3D Android racing game live on Google Play, two deployed commerce platforms with multi-role workflows, Razorpay payments, real-time communication, and automated E2E testing, one live business website with an admin panel, and an embedded security proof-of-concept.
       </p>
 
       <div className="space-y-12 sm:space-y-16">
@@ -515,7 +515,7 @@ export default function Projects({ tnBikeRaceImages }: { tnBikeRaceImages?: Proj
               </a>
 
               <span className="inline-flex items-center justify-center gap-1.5 text-xs font-mono text-muted px-3 py-2.5 rounded-lg bg-surface-2 border border-border">
-                Production Agri-Store
+                Learning Project
               </span>
             </div>
           </div>
@@ -548,7 +548,7 @@ export default function Projects({ tnBikeRaceImages }: { tnBikeRaceImages?: Proj
             </div>
 
             <p className="text-xs text-muted mb-4">
-              Complete end-to-end execution from initial schema design to live customer transactions:
+              Complete end-to-end execution from initial schema design to a live deployment:
             </p>
 
             <div className="grid grid-cols-1 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3">

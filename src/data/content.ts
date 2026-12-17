@@ -195,14 +195,14 @@ export const yazhisaiProject = {
 export const milkyMushroomProject = {
   id: "milky-mushroom",
   title: "Milky Mushroom – E-Commerce Platform",
-  subtitle: "Production E-Commerce Platform for Agri-Business",
-  badge: "Production E-Commerce Platform",
-  type: "Independent Project / Family Business",
+  subtitle: "Full-Stack E-Commerce Learning Project",
+  badge: "Full-Stack E-Commerce Project",
+  type: "Independent Learning Project",
   position: "Full Stack Developer",
   liveUrl: "https://milkymushroom.in",
-  githubUrl: null, // Private production repository
+  githubUrl: null, // No public repository link
   description:
-    "Production e-commerce platform built for a family agri-business. Owned the complete product lifecycle from architecture to production deployment.",
+    "A full-stack e-commerce platform I designed, built and deployed on my own as a learning project, using a mushroom store as the sample business.",
   stack: [
     "Next.js 15",
     "Supabase",
@@ -226,7 +226,7 @@ export const milkyMushroomProject = {
     { step: "2", title: "Development", detail: "Built catalog, cart, checkout, admin panel & route-level authentication guards" },
     { step: "3", title: "Testing", detail: "End-to-end payment flows, webhooks verification & review authenticity validation" },
     { step: "4", title: "Deployment", detail: "Vercel edge deployment with automated CI/CD and Supabase database hosting" },
-    { step: "5", title: "Production", detail: "Active customer ordering, shipment tracking alerts & performance monitoring" },
+    { step: "5", title: "Live Site", detail: "Running on a custom domain with shipment tracking alerts & performance monitoring" },
   ],
   keyFeatures: [
     "Product/catalog management",
@@ -245,7 +245,7 @@ export const milkyMushroomProject = {
     source: "Google PageSpeed Insights",
   },
   lifecycleStatement:
-    "Owned the complete product lifecycle: Architecture → Development → Testing → Deployment → Production.",
+    "Owned the complete product lifecycle: Architecture → Development → Testing → Deployment → Live Site.",
 };
 
 export const tnBikeRaceProject = {
